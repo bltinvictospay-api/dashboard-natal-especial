@@ -1,0 +1,14 @@
+{
+  "name": "natal-feliz-pix",
+  "version": "1.0.0",
+  "description": "Servidor Natal Feliz com pagina de arrecadacao e geracao Pix via Mercado Pago",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.1",
+    "mercadopago": "^2.5.0"
+  }
+}
